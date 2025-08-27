@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Bascketball Scoreboard</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+
+<body>
+
+    <div class="container">
+        <div class="column">
+            <h3>HOME</h3>
+            <h2 class="score" id="homeScore">0</h2>
+            <div>
+                <button id="home-score-btn-1" onclick="homeIncreaseScoreOne()">+1</button>
+                <button id="home-score-btn-2" onclick="homeIncreaseScoreTwo()">+2</button>
+                <button id="home-score-btn-3" onclick="homeIncreaseScoreThree()">+3</button>
+            </div>
+        </div>
+
+         <div class="column">
+            <h3>GUEST</h3>
+            <h2 class="score" id="guestScore">0</h2>
+            <div>
+                <button id="guest-score-btn-1" onclick="increaseScoreOne()" >+1</button>
+                <button id="guest-score-btn-2" onclick="increaseScoreTwo()">+2</button>
+                <button id="guest-score-btn-3" onclick="increaseScoreThree()">+3</button>
+            </div>
+         </div>
+    </div>
+
+   
+
+</body>
+
+<script src="index.js"></script>
+</html>

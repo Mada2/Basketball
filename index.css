@@ -1,0 +1,58 @@
+
+body {
+    margin: 0;
+    text-align: center;
+    background:  #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #EEEEEE;
+    font-weight: 700;
+    font-size: 40px;
+    font-style: bold;
+    letter-spacing: 0%;
+    
+}
+
+.score {
+    background: #080001;
+    border-radius: 5px;
+    font-size: 90px;
+    color:#f94f6d;
+    width: 120px;
+    margin: 20px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    letter-spacing: 0%;
+    height: 126.67px;
+    text-align: center; 
+    padding:20% 5% 0% 5%;
+    width: 155px;  
+    height: 120px;     
+    top: 125px;
+    left: 82px;                            
+}
+
+button {
+    background: none;
+    color: #9AABD8;
+    border-style:none;
+    border-style: solid;
+    border-color: #9AABD8;
+    border-radius: 5px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    width: 50px;
+    height: 45px;
+    top: 271px;
+    left: 82px;
+    cursor: pointer;
+    padding-left: 20;
+
+}
+
+
